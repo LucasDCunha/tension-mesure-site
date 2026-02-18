@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "features": "Recursos",
+    "howItWorks": "Como Funciona",
+    "pricing": "Preços",
+    "contact": "Contato",
+    "download": "Baixar"
+  },
+  "hero": {
+    "overline": "Para Personal Trainers",
+    "title": "Meça a Força Máxima. Treine Melhor.",
+    "subtitle": "Conecte sua balança BLE, meça a força máxima dos seus clientes, detecte desequilíbrios musculares e acompanhe o progresso ao longo do tempo — tudo pelo celular.",
+    "appStore": "Baixar na App Store",
+    "googlePlay": "Disponível no Google Play",
+    "comingSoon": "Em Breve"
+  },
+  "features": {
+    "title": "Recursos Poderosos",
+    "subtitle": "Tudo o que você precisa para medir, acompanhar e melhorar o desempenho dos seus clientes.",
+    "ble": {
+      "title": "Integração com Balança BLE",
+      "description": "Conecte-se sem fio a qualquer balança Bluetooth Low Energy para medição de força em tempo real com reconexão automática."
+    },
+    "clients": {
+      "title": "Gestão de Clientes",
+      "description": "Organize clientes com perfis, anotações e histórico completo de medições em um só lugar."
+    },
+    "imbalance": {
+      "title": "Detecção de Desequilíbrio E/D",
+      "description": "Compare medições do lado esquerdo e direito para identificar assimetrias musculares com indicadores visuais."
+    },
+    "charts": {
+      "title": "Gráficos de Progresso",
+      "description": "Visualize ganhos de força ao longo do tempo com gráficos claros e intuitivos e análise de tendências."
+    },
+    "offline": {
+      "title": "Suporte Offline",
+      "description": "Funcionalidade completa sem internet. Meça e salve dados offline — sincroniza automaticamente ao reconectar."
+    },
+    "language": {
+      "title": "Multi-idioma",
+      "description": "Disponível em Inglês, Português, Espanhol, Francês e Alemão para atender treinadores no mundo todo."
+    },
+    "export": {
+      "title": "Exportação de Dados",
+      "description": "Exporte dados de clientes e relatórios de medição como CSV para análise externa e registro."
+    },
+    "cloud": {
+      "title": "Sincronização na Nuvem",
+      "description": "Mantenha seus dados seguros e sincronizados em todos os seus dispositivos com backup automático na nuvem."
+    }
+  },
+  "howItWorks": {
+    "title": "Como Funciona",
+    "subtitle": "Comece em três passos simples.",
+    "step1": {
+      "title": "Conecte Sua Balança",
+      "description": "Pareie qualquer balança compatível com BLE via Bluetooth em segundos. O app reconecta automaticamente para sessões sem interrupção."
+    },
+    "step2": {
+      "title": "Meça Seu Cliente",
+      "description": "Registre a força máxima para qualquer exercício. Compare lado esquerdo e direito, adicione notas e acompanhe cada detalhe."
+    },
+    "step3": {
+      "title": "Acompanhe o Progresso",
+      "description": "Monitore melhorias ao longo do tempo com gráficos detalhados, relatórios de desequilíbrio e dados exportáveis."
+    }
+  },
+  "screenshots": {
+    "title": "Veja em Ação",
+    "subtitle": "Explore a experiência Peak Pull.",
+    "clients": "Gerencie Clientes",
+    "measure": "Meça a Força Máxima",
+    "compare": "Compare Esquerdo/Direito",
+    "imbalance": "Detecte Desequilíbrios",
+    "timeline": "Linha do Tempo"
+  },
+  "pricing": {
+    "title": "Preços Simples",
+    "subtitle": "Comece grátis, faça upgrade quando precisar.",
+    "free": {
+      "name": "Grátis",
+      "price": "Grátis",
+      "description": "Perfeito para começar",
+      "features": [
+        "Até 3 clientes",
+        "Até 5 exercícios por cliente",
+        "Medições básicas",
+        "Suporte offline"
+      ],
+      "cta": "Começar"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "Em Breve",
+      "description": "Para treinadores profissionais",
+      "features": [
+        "Clientes ilimitados",
+        "Exercícios ilimitados",
+        "Detecção de desequilíbrio E/D",
+        "Gráficos e análises de progresso",
+        "Exportação de dados (CSV)",
+        "Sincronização na nuvem entre dispositivos",
+        "Suporte prioritário"
+      ],
+      "cta": "Em Breve"
+    },
+    "popular": "Popular"
+  },
+  "cta": {
+    "title": "Pronto para treinar melhor?",
+    "subtitle": "Baixe o Peak Pull e comece a medir hoje.",
+    "appStore": "Baixar na App Store",
+    "googlePlay": "Disponível no Google Play"
+  },
+  "footer": {
+    "description": "O app essencial de medição de força para personal trainers.",
+    "links": "Links",
+    "legal": "Legal",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço",
+    "contact": "Contato",
+    "rights": "Todos os direitos reservados."
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Tem dúvidas, sugestões ou propostas de parceria? Adoraríamos ouvir você.",
+    "emailLabel": "Envie um email para",
+    "responseTime": "Normalmente respondemos em 24-48 horas."
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "lastUpdated": "Última atualização: Fevereiro de 2026"
+  },
+  "terms": {
+    "title": "Termos de Serviço",
+    "lastUpdated": "Última atualização: Fevereiro de 2026"
+  },
+  "notFound": {
+    "title": "Página Não Encontrada",
+    "description": "A página que você está procurando não existe ou foi movida.",
+    "backHome": "Voltar ao Início"
+  },
+  "language": {
+    "en": "English",
+    "pt": "Português"
+  }
+}

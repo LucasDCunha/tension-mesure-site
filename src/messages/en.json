@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "download": "Download"
+  },
+  "hero": {
+    "overline": "For Personal Trainers",
+    "title": "Measure Peak Force. Train Smarter.",
+    "subtitle": "Connect your BLE scale, measure your clients' peak strength, detect muscle imbalances, and track progress over time — all from your phone.",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play",
+    "comingSoon": "Coming Soon"
+  },
+  "features": {
+    "title": "Powerful Features",
+    "subtitle": "Everything you need to measure, track, and improve your clients' performance.",
+    "ble": {
+      "title": "BLE Scale Integration",
+      "description": "Connect wirelessly to any Bluetooth Low Energy scale for real-time force measurement with auto-reconnect."
+    },
+    "clients": {
+      "title": "Client Management",
+      "description": "Organize clients with profiles, notes, and complete measurement history in one place."
+    },
+    "imbalance": {
+      "title": "L/R Imbalance Detection",
+      "description": "Compare left and right side measurements to identify muscle asymmetries with visual indicators."
+    },
+    "charts": {
+      "title": "Progress Charts",
+      "description": "Visualize strength gains over time with clear, intuitive charts and trend analysis."
+    },
+    "offline": {
+      "title": "Offline Support",
+      "description": "Full functionality without internet. Measure and save data offline — syncs automatically when reconnected."
+    },
+    "language": {
+      "title": "Multi-language",
+      "description": "Available in English, Portuguese, Spanish, French, and German to serve trainers worldwide."
+    },
+    "export": {
+      "title": "Data Export",
+      "description": "Export client data and measurement reports as CSV for external analysis and record keeping."
+    },
+    "cloud": {
+      "title": "Cloud Sync",
+      "description": "Keep your data safe and synchronized across all your devices with automatic cloud backup."
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Get started in three simple steps.",
+    "step1": {
+      "title": "Connect Your Scale",
+      "description": "Pair any BLE-compatible scale via Bluetooth in seconds. The app auto-reconnects for seamless sessions."
+    },
+    "step2": {
+      "title": "Measure Your Client",
+      "description": "Record peak force for any exercise. Compare left and right sides, add notes, and track every detail."
+    },
+    "step3": {
+      "title": "Track Progress",
+      "description": "Monitor improvements over time with detailed charts, imbalance reports, and exportable data."
+    }
+  },
+  "screenshots": {
+    "title": "See It in Action",
+    "subtitle": "Explore the Peak Pull experience.",
+    "clients": "Turn Scales Pro",
+    "measure": "Track Peak Force",
+    "compare": "Compare Left/Right",
+    "imbalance": "Spot Imbalances",
+    "timeline": "Session Timeline"
+  },
+  "pricing": {
+    "title": "Simple Pricing",
+    "subtitle": "Start free, upgrade when you need more.",
+    "free": {
+      "name": "Free",
+      "price": "Free",
+      "description": "Perfect for getting started",
+      "features": [
+        "Up to 3 clients",
+        "Up to 5 exercises per client",
+        "Basic measurements",
+        "Offline support"
+      ],
+      "cta": "Get Started"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "Coming Soon",
+      "description": "For professional trainers",
+      "features": [
+        "Unlimited clients",
+        "Unlimited exercises",
+        "L/R imbalance detection",
+        "Progress charts & analytics",
+        "Data export (CSV)",
+        "Cloud sync across devices",
+        "Priority support"
+      ],
+      "cta": "Coming Soon"
+    },
+    "popular": "Popular"
+  },
+  "cta": {
+    "title": "Ready to train smarter?",
+    "subtitle": "Download Peak Pull and start measuring today.",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play"
+  },
+  "footer": {
+    "description": "The essential strength measurement app for personal trainers.",
+    "links": "Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions, feedback, or partnership inquiries? We'd love to hear from you.",
+    "emailLabel": "Email us at",
+    "responseTime": "We typically respond within 24-48 hours."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: February 2026"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: February 2026"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home"
+  },
+  "language": {
+    "en": "English",
+    "pt": "Português"
+  }
+}
